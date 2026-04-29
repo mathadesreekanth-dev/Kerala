@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiggy Clone</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Basis Grotesque Pro', sans-serif; }
+        
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 10%;
+            box-shadow: 0 15px 40px -20px rgba(40,44,63,.15);
+            position: sticky; top: 0; background: white; z-index: 1000;
+        }
+        .logo { font-weight: bold; color: #fc8019; font-size: 24px; text-decoration: none; }
+        .nav-links a { margin-left: 30px; text-decoration: none; color: #3d4152; font-weight: 500; }
+
+        /* Hero Section */
+        .hero {
+            background-color: #fc8019;
+            color: white;
+            padding: 60px 10%;
+            text-align: center;
+        }
+        .search-container { margin-top: 20px; }
+        .search-container input {
+            padding: 15px; width: 400px; border: none; border-radius: 5px 0 0 5px; outline: none;
+        }
+        .search-container button {
+            padding: 15px 25px; border: none; background: #282c3f; color: white; 
+            font-weight: bold; cursor: pointer; border-radius: 0 5px 5px 0;
+        }
+
+        /* Content Section */
+        .container { padding: 40px 10%; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .card { transition: transform 0.2s; cursor: pointer; }
+        .card:hover { transform: scale(0.95); }
+        .card img { width: 100%; border-radius: 15px; height: 180px; object-fit: cover; }
+        .card h3 { margin-top: 10px; color: #3d4152; }
+        .card p { color: #686b78; font-size: 14px; margin-top: 5px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">SWIGGY</a>
+        <div class="nav-links">
+            <a href="#">Search</a>
+            <a href="#">Offers</a>
+            <a href="#">Help</a>
+            <a href="#">Sign In</a>
+            <a href="#">Cart</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Hungry?</h1>
+        <p>Order food from favourite restaurants near you.</p>
+        <div class="search-container">
+            <input type="text" placeholder="Enter your delivery location">
+            <button>FIND FOOD</button>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2>Top Restaurant Chains</h2>
+        <div class="grid">
+            <!-- Restaurant Card 1 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500" alt="Burger">
+                <h3>Burger King</h3>
+                <p>⭐ 4.2 • 25-30 mins</p>
+                <p>Burgers, American</p>
+            </div>
+            <!-- Restaurant Card 2 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500" alt="Pizza">
+                <h3>Pizza Hut</h3>
+                <p>⭐ 4.0 • 35-40 mins</p>
+                <p>Pizzas, Italian</p>
+            </div>
+            <!-- Restaurant Card 3 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=500" alt="Noodles">
+                <h3>Chinese Wok</h3>
+                <p>⭐ 4.5 • 20-25 mins</p>
+                <p>Chinese, Asian</p>
+            </div>
+            <!-- Restaurant Card 4 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1552539618-7eec9b4d1796?auto=format&fit=crop&w=500" alt="Dosa">
+                <h3>Sagar Ratna</h3>
+                <p>⭐ 4.3 • 30-35 mins</p>
+                <p>South Indian</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
